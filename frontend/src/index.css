@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tự thêm một số hiệu ứng nếu muốn ở đây */
+body {
+  margin: 0;
+  padding: 0;
+}
